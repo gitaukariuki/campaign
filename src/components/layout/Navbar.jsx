@@ -31,11 +31,11 @@ function Navbar() {
         <div className="logo">
 
           <div className="logo-circle">
-            CP
+            CJ
           </div>
 
           <div>
-            <h3>CampaignPro</h3>
+            <h3>CJ 4 MCA</h3>
             <small>Tebere Ward</small>
           </div>
 

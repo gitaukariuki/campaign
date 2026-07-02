@@ -1,85 +1,53 @@
-import {
-BrowserRouter,
-Routes,
-Route
-} from "react-router-dom";
-
-
-import Navbar from "./components/Navbar";
-import Hero from "./components/Hero";
-import About from "./components/About";
-import Agenda from "./components/Agenda";
-import News from "./components/News";
-import Events from "./components/Events";
-import Join from "./components/Join";
-import Footer from "./components/Footer";
-
-
-import AdminLogin from "./admin/AdminLogin";
-import AdminDashboard from "./admin/AdminDashboard";
-
-
-
-function PublicSite(){
-
-return (
-
-<>
-<Navbar/>
-<Hero/>
-<About/>
-<Agenda/>
-<News/>
-<Events/>
-<Join/>
-<Footer/>
-</>
-
-)
-
-}
-
-
-
-
+import Navbar from "./components/layout/Navbar";
+import Hero from "./components/sections/Hero";
+import About from "./components/sections/About";
+import Manifesto from "./components/sections/Manifesto";
+import Statistics from "./components/sections/Statistics";
+import Projects from "./components/sections/Projects";
+import News from "./components/sections/News";
+import Events from "./components/sections/Events";
+import Gallery from "./components/sections/Gallery";
+import Volunteer from "./components/sections/Volunteer";
+import Contact from "./components/sections/Contact";
+import Footer from "./components/layout/Footer";
+import ScrollProgress from "./components/layout/ScrollProgress";
 
 function App(){
 
-return (
+return(
 
-<BrowserRouter>
+<>
 
+<ScrollProgress/>
 
-<Routes>
+<Navbar/>
 
+<Hero/>
 
-<Route
-path="/"
-element={<PublicSite/>}
-/>
+<About/>
 
+<Manifesto/>
 
-<Route
-path="/admin"
-element={<AdminLogin/>}
-/>
+<Statistics/>
 
+<Projects/>
 
-<Route
-path="/dashboard"
-element={<AdminDashboard/>}
-/>
+<News/>
 
+<Events/>
 
-</Routes>
+<Gallery/>
 
+<Volunteer/>
 
-</BrowserRouter>
+<Contact/>
 
+<Footer/>
 
-)
+</>
+
+);
 
 }
-
 
 export default App;
