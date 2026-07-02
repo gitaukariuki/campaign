@@ -1,0 +1,76 @@
+.volunteer{
+
+background:linear-gradient(135deg,#0B6E4F,#084C38);
+
+color:white;
+
+}
+
+.volunteer-container{
+
+display:grid;
+
+grid-template-columns:1fr 1fr;
+
+gap:60px;
+
+align-items:center;
+
+}
+
+.volunteer h2{
+
+color:white;
+
+margin:20px 0;
+
+}
+
+.volunteer p{
+
+color:white;
+
+opacity:.9;
+
+}
+
+.volunteer-form{
+
+background:white;
+
+padding:40px;
+
+border-radius:24px;
+
+box-shadow:var(--shadow-lg);
+
+display:flex;
+
+flex-direction:column;
+
+gap:18px;
+
+}
+
+.volunteer-form input,
+.volunteer-form textarea{
+
+padding:16px;
+
+border:1px solid #ddd;
+
+border-radius:12px;
+
+font-size:16px;
+
+}
+
+@media(max-width:900px){
+
+.volunteer-container{
+
+grid-template-columns:1fr;
+
+}
+
+}
